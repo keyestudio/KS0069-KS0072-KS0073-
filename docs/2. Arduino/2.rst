@@ -7,7 +7,7 @@
 Arduino information contains library files and project code ,please
 click to download for follow-up study.
 
-Data download:  :download:`Arduino <./Arduino.7z>`
+Data download: :download:`Arduino <./Arduino.7z>`
 
 2.2 Software Download
 ---------------------
@@ -30,7 +30,23 @@ and start it.
 Connecting the board to the computer，and select the development board
 and port.
 
+**1.Choose the REV4 board**
+
 |image3|
+
+**2.Choose the MEGA 2560 board**
+
+Select the development board
+
+|image4|
+
+Select the development board serial port.
+
+**Note: After connecting the development board to the computer, other
+serial ports (such as COM3) may appear. Please do not select the COM1
+port.**
+
+|image5|
 
 2.4 Add Library
 ---------------
@@ -40,7 +56,7 @@ Library]. This method can only import one library file at a time. If the
 product has multiple libraries, please import them one by one following
 this process!
 
-|image4|
+|image6|
 
 2.5 Project
 -----------
@@ -71,7 +87,10 @@ this process!
     Project/Project20
     Project/Project21
 
+
 .. |image1| image:: media/1.gif
 .. |image2| image:: media/2.gif
 .. |image3| image:: media/Anima.gif
-.. |image4| image:: media/14.gif
+.. |image4| image:: media/image-20251127105359078.png
+.. |image5| image:: media/image-20251127105445727.png
+.. |image6| image:: media/14.gif
